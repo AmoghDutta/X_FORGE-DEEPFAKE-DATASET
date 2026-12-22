@@ -1,7 +1,5 @@
 # X-Forge: Multi-Intensity Synthetic Face Manipulation Dataset
 
-\<p align="center">   \<b>A Research Dataset for Deepfake Detection and Synthetic Media Forensics\</b> \</p>
-
 ## Overview
 
 **X-Forge** is a multi-intensity synthetic facial manipulation dataset developed to support research in deepfake detection, synthetic media analysis, and facial image forensics.
@@ -48,8 +46,7 @@ X-Forge-Dataset/
 │   └── ... 
 │
 ├── metadata.csv
-│
-└── README.md
+
 ```
 
 The authentic images and generated images are organized separately. Generated images are categorized according to their assigned manipulation intensity levels.
